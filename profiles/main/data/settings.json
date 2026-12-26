@@ -1,0 +1,284 @@
+{
+	"[dockercompose]": {
+		"editor.autoIndent": "advanced",
+		"editor.defaultFormatter": "redhat.vscode-yaml",
+		"editor.insertSpaces": true,
+		"editor.quickSuggestions": {
+			"comments": false,
+			"other": true,
+			"strings": true
+		},
+		"editor.tabSize": 2
+	},
+	"[git-commit]": {
+		"editor.rulers": [
+			72
+		],
+		"workbench.editor.restoreViewState": false
+	},
+	"[github-actions-workflow]": {
+		"editor.defaultFormatter": "redhat.vscode-yaml"
+	},
+	"[go]": {
+		"editor.codeActionsOnSave": {
+			"source.organizeImports": "never"
+		},
+		"editor.defaultFormatter": "golang.go"
+	},
+	"[gotmpl]": {},
+	"[html]": {
+		"editor.defaultFormatter": "vscode.html-language-features"
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "vscode.json-language-features",
+		"editor.quickSuggestions": {
+			"strings": true
+		},
+		"editor.suggest.insertMode": "replace"
+	},
+	"[markdown]": {
+		"editor.detectIndentation": false,
+		"editor.fontSize": 16,
+		"editor.fontWeight": "400",
+		"editor.insertSpaces": true,
+		"editor.lineHeight": 1.75,
+		"editor.rulers": [],
+		"editor.wordWrap": "bounded",
+		"editor.wordWrapColumn": 80,
+		"workbench.editor.languageDetection": false
+	},
+	"[mdx]": {
+		"editor.fontSize": 16,
+		"editor.fontWeight": "300",
+		"editor.lineHeight": 1.75,
+		"editor.lineNumbers": "off",
+		"editor.rulers": [],
+		"editor.wordWrap": "bounded",
+		"editor.wordWrapColumn": 80,
+		"workbench.editor.languageDetection": false
+	},
+	"[python]": {
+		"diffEditor.ignoreTrimWhitespace": false,
+		"editor.codeActionsOnSave": {
+			"source.organizeImports.ruff": "always"
+		},
+		"editor.defaultFormatter": "charliermarsh.ruff",
+		"editor.formatOnType": true,
+		"editor.insertSpaces": true,
+		"editor.tabSize": 4,
+		"editor.wordBasedSuggestions": "off"
+	},
+	"[ruby]": {
+		"editor.defaultColorDecorators": "never"
+	},
+	"[shellscript]": {
+		"editor.bracketPairColorization.enabled": false
+	},
+	"[svg]": {
+		"editor.defaultFormatter": "jock.svg"
+	},
+	"[toml]": {
+		"editor.defaultFormatter": "tombi-toml.tombi"
+	},
+	"[txt]": {
+		"editor.tabCompletion": "off"
+	},
+	"[yaml]": {
+		"diffEditor.ignoreTrimWhitespace": false,
+		"editor.defaultFormatter": "redhat.vscode-yaml",
+		"editor.detectIndentation": false,
+		"editor.insertSpaces": true,
+		"editor.rulers": [
+			80
+		]
+	},
+	"catppuccin-icons.associations.folders": {
+		"_includes": "folder_include"
+	},
+	"chat.disableAIFeatures": true,
+	"diffEditor.codeLens": true,
+	"diffEditor.experimental.showMoves": true,
+	"diffEditor.ignoreTrimWhitespace": true,
+	"diffEditor.renderSideBySide": false,
+	"editor.acceptSuggestionOnEnter": "off",
+	"editor.accessibilitySupport": "off",
+	"editor.cursorBlinking": "phase",
+	"editor.cursorWidth": 2,
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"editor.find.addExtraSpaceOnTop": false,
+	"editor.fontFamily": "'MD IO', monospace",
+	"editor.fontLigatures": true,
+	"editor.fontSize": 14,
+	"editor.fontWeight": "400",
+	"editor.formatOnPaste": true,
+	"editor.formatOnSave": true,
+	"editor.formatOnType": true,
+	"editor.insertSpaces": false,
+	"editor.letterSpacing": 0.5,
+	"editor.lightbulb.enabled": "off",
+	"editor.lineHeight": 1.7,
+	"editor.minimap.enabled": false,
+	"editor.minimap.showSlider": "always",
+	"editor.multiCursorModifier": "ctrlCmd",
+	"editor.renderControlCharacters": false,
+	"editor.renderLineHighlight": "none",
+	"editor.stickyScroll.defaultModel": "foldingProviderModel",
+	"editor.stickyScroll.enabled": true,
+	"editor.suggestSelection": "first",
+	"editor.tabCompletion": "on",
+	"editor.tabSize": 2,
+	"editor.unicodeHighlight.ambiguousCharacters": false,
+	"editor.wordWrapColumn": 120,
+	"editorconfig.generateAuto": false,
+	"emmet.excludeLanguages": [
+		"markdown"
+	],
+	"emmet.includeLanguages": {
+		"astro": "html",
+		"liquid": "html",
+		"nunjucks": "html",
+		"postcss": "css",
+		"vento": "html",
+		"vue": "html",
+		"vue-html": "html"
+	},
+	"errorLens.enabledInMergeConflict": false,
+	"explorer.confirmDelete": false,
+	"explorer.confirmDragAndDrop": false,
+	"files.associations": {
+		"*.guides": "json",
+		"*.webc": "html",
+	},
+	"files.eol": "\n",
+	"files.hotExit": "onExitAndWindowClose",
+	"files.insertFinalNewline": true,
+	"fountain.pdf.printNotes": true,
+	"fountain.pdf.printTitlePage": false,
+	"git.addAICoAuthor": "all",
+	"git.autofetch": true,
+	"git.confirmSync": false,
+	"git.rebaseWhenSync": true,
+	"git.showActionButton": {
+		"publish": false
+	},
+	"git.suggestSmartCommit": false,
+	"git.useCommitInputAsStashMessage": true,
+	"github.gitProtocol": "ssh",
+	"html.format.wrapLineLength": 0,
+	"js/ts.preferences.preferTypeOnlyAutoImports": true,
+	"js/ts.preferGoToSourceDefinition": true,
+	"json.schemaDownload.trustedDomains": {
+		"https://biomejs.dev": true,
+		"https://developer.microsoft.com/json-schemas/": true,
+		"https://json-schema.org/": true,
+		"https://json.schemastore.org/": true,
+		"https://raw.githubusercontent.com": true,
+		"https://raw.githubusercontent.com/devcontainers/spec/": true,
+		"https://raw.githubusercontent.com/microsoft/vscode/": true,
+		"https://schemastore.azurewebsites.net/": true,
+		"https://spec.openapis.org/": true,
+		"https://www.schemastore.org/": true
+	},
+	"json.schemas": [
+		{
+			"fileMatch": [
+				"renovate.json"
+			],
+			"url": "https://docs.renovatebot.com/renovate-schema.json"
+		}
+	],
+	"markdown.extension.toc.orderedList": true,
+	"python.languageServer": "None",
+	"python.terminal.activateEnvironment": false,
+	"search.exclude": {
+		"**/_site": true,
+		"**/pnpm-lock.yaml": true
+	},
+	"security.workspace.trust.startupPrompt": "never",
+	"security.workspace.trust.untrustedFiles": "open",
+	"smartClicks.htmlLanguageIds": [
+		"html",
+		"vue",
+		"svelte",
+		"vento"
+	],
+	"spellright.documentTypes": [
+		"markdown",
+		"latex",
+		"restructuredtext",
+		"plaintext"
+	],
+	"spellright.language": [
+		"en"
+	],
+	"svg.preview.mode": "svg",
+	"task.verboseLogging": true,
+	"telemetry.telemetryLevel": "error",
+	"terminal.external.osxExec": "Ghostty.app",
+	"terminal.external.windowsExec": "wt.exe",
+	"terminal.integrated.altClickMovesCursor": false,
+	"terminal.integrated.defaultLocation": "editor",
+	"terminal.integrated.defaultProfile.osx": "fish",
+	"terminal.integrated.env.osx": {
+		"EDITOR": "codium --wait"
+	},
+	"terminal.integrated.fontSize": 14,
+	"terminal.integrated.initialHint": false,
+	"update.mode": "start",
+	"window.dialogStyle": "custom",
+	"window.restoreWindows": "folders",
+	"workbench.editor.defaultBinaryEditor": "default",
+	"workbench.editor.useModal": "off",
+	"workbench.editorAssociations": {
+		"*.svg": "default"
+	},
+	"workbench.secondarySideBar.showLabels": false,
+	"workbench.startupEditor": "none",
+	"yaml.disableSchemaDetection": [
+		"**/site.yaml",
+		"**/site.yml"
+	],
+	"yaml.extension.recommendations": false,
+	"yaml.format.proseWrap": "always",
+	"yaml.schemas": {
+		"https://www.schemastore.org/github-issue-forms.json": [
+			"**/.github/ISSUE_TEMPLATE/*.yml",
+			"!config.yml"
+		]
+	},
+	"redhat.telemetry.enabled": true,
+	"workbench.iconTheme": "catppuccin-macchiato",
+	"workbench.experimental.modernUIEditorTabStyle": "pill",
+	"workbench.productIconTheme": "icons-carbon",
+	"terminal.integrated.shellIntegration.enabled": false,
+	"workbench.experimental.modernUI": false,
+	"workbench.colorTheme": "Moegi Dark",
+	"update.showReleaseNotes": false,
+	"tombi.env": {
+		"TOMBI_SCHEMA_TRUSTED_HOSTS": "api.local.forte.is"
+	},
+	"git-graph-rs.commitAuthors": [
+		{
+			"name": "Noel Forte",
+			"email": "noel@forte.is"
+		}
+	],
+	"git-graph-rs.repository.commits.fetchAvatars": true,
+	"git-graph-rs.repository.fetchAndPrune": true,
+	"git-graph-rs.graph.colours": [
+		"#e78284",
+		"#ef9f76",
+		"#a6d189",
+		"#99d1db",
+		"#8caaee",
+		"#babbf1"
+	],
+	"editor.inlayHints.enabled": "offUnlessPressed",
+	"svelte.enable-ts-plugin": true,
+	"[svelte]": {
+		"editor.defaultFormatter": "svelte.svelte-vscode"
+	},
+	"basedpyright.analysis.typeCheckingMode": "standard",
+	"syncSettings.gitInitMessage": "profile({{profile}}): init -- {{now|date:iso}}",
+	"syncSettings.gitUpdateMessage": "profile({{profile}}): update -- {{now|date:iso}}",
+}

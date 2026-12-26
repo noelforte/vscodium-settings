@@ -1,0 +1,66 @@
+disabled: []
+enabled:
+  - id: antfu.icons-carbon
+    uuid: 659a35e1-7b7f-4b47-822d-0d96fd6e13e7
+  - id: antfu.smart-clicks
+    uuid: 11144816-80bd-462b-8867-9153997fae7d
+  - id: ban.spellright
+    uuid: 7d236dd4-6af6-48f4-9464-6bf82ad36aaa
+  - id: bmalehorn.vscode-fish
+    uuid: efa79b03-91c5-4c6a-9846-0a7b6f7af05e
+  - id: Catppuccin.catppuccin-vsc-icons
+    uuid: 625b9abd-dfac-405b-bf34-e65f46e2f22f
+  - id: charliermarsh.ruff
+    uuid: c2ca9b43-fa38-44fc-928e-5125970b9c00
+  - id: dbaeumer.vscode-eslint
+    uuid: 583b2b34-2c1e-4634-8c0b-0b82e283ea3a
+  - id: ddiu8081.moegi-theme
+    uuid: ad89b35d-addd-453b-bb3e-3b1b400e983b
+  - id: detachhead.basedpyright
+    uuid: 249aa903-c0c5-4eb3-9deb-06895c663b8b
+  - id: dprint.dprint
+    uuid: a71f21fc-951b-4829-92f5-ba423b77109f
+  - id: EditorConfig.EditorConfig
+    uuid: f60a60a6-95ba-42d4-b41c-3d24c1b89588
+  - id: esbenp.prettier-vscode
+    uuid: 96fa4707-6983-4489-b7c5-d5ffdfdcce90
+  - id: golang.go
+    uuid: d6f6cfea-4b6f-41f4-b571-6ad2ab7918da
+  - id: hangxingliu.vscode-systemd-support
+    uuid: 422d9344-2afe-4ddb-8b9d-f21339087d60
+  - id: jock.svg
+    uuid: 4ae6dc82-7981-4f10-bd81-2d72aec37f39
+  - id: joelhill.go-template
+    uuid: 0a3aef40-07c2-4777-83d3-012e488af59a
+  - id: matthewpi.caddyfile-support
+    uuid: c1d1ec36-b62e-4046-b2e6-0e49df95a9f8
+  - id: ms-python.debugpy
+    uuid: 4bd5d2c9-9d65-401a-b0b2-7498d9f17615
+  - id: ms-python.python
+    uuid: f1f59ae4-9318-4f3c-a9b5-81b2eaa5f8a5
+  - id: mythreyak.open-remote-devcontainer
+    uuid: 868ca82b-bffd-40cd-b9ac-1137c316adfd
+  - id: neophack.git-graph-rs
+    uuid: c941f97c-c19a-42be-a283-94f712209cb6
+  - id: oscarotero.vento-syntax
+    uuid: 21c05555-a20e-4d5f-9ed5-f816b21fe974
+  - id: piersdeseilligny.betterfountain
+    uuid: b19a8c92-4f0d-4897-a655-0f70cf7ccbb9
+  - id: redhat.vscode-yaml
+    uuid: 2061917f-f76a-458a-8da9-f162de22b97e
+  - id: ronnidc.nunjucks
+    uuid: 398e1e5e-140d-435d-990a-37a04993a9fa
+  - id: samuelcolvin.jinjahtml
+    uuid: 8b477a76-974c-403d-a454-58028c1709d1
+  - id: svelte.svelte-vscode
+    uuid: c5463f77-75d9-4a25-8cc4-d8541a461285
+  - id: timonwong.shellcheck
+    uuid: f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6
+  - id: tombi-toml.tombi
+    uuid: bb77ad7f-cbc2-4e7a-8793-aa8f16a4ff2f
+  - id: usernamehw.errorlens
+    uuid: 9d8c32ab-354c-4daf-a9bf-20b633734435
+  - id: yzhang.markdown-all-in-one
+    uuid: 98790d67-10fa-497c-9113-f6c7489207b2
+  - id: zokugun.cron-tasks
+    uuid: b7bbbbd5-7a39-4312-87aa-ef6a41de67fb
